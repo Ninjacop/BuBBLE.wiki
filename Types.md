@@ -9,12 +9,12 @@ Example:
 '("some text")
 
 ## Characters 
-Characters (or Chars) are declared by encasing the char in single quotes (' ').
+Characters (or Chars) are declared by adding "#\" before the char.
 
 Example: 
-'s'
+#\s
 
-'('s')
+'(#\s)
 
 ## Integers 
 Integers are whole numbers that go from -2^29 to 2^29-1. 
