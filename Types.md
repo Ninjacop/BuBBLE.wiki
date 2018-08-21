@@ -26,7 +26,9 @@ Floats are identified like any other language, but as of the latest build (v0.1.
 ex. 
 
 1.24
+
 3.5
+
 5.345678965432345678987654567
 
 
@@ -34,6 +36,7 @@ ex.
 When mod or rem doesn't work for a certain operation (i.e. (mod 22 7)) you can express it as a Ratio, but as of the lastest build (v0.1.1), cannot be used with any math function.
 
 ex. 
+
     22/7 => 22 % 7
 
     13/4 => 13 % 4
