@@ -56,7 +56,7 @@ So there is Eqv and Equal to test for more restrictive (eqv) comparison, and mor
     $ (gte 10 10) => true
     $ (gte 5 10) => true
 
-# Bitwise Operators
+# Logical Operators
 
 ## And
 Takes 2 arguments that both args have to evaluate (or be) a boolean and be true
