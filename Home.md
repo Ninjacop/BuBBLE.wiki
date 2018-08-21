@@ -7,7 +7,7 @@
 - [Defining Variables]()
 - [Conditionals]()
 - [Regular/Anonymous Functions]()
-- [Hexadecimals/Octals/Binary]()
+- [Hexadecimals/Octals/Binary/Decimals](https://github.com/Ninjacop/BuBBLE/wiki/Hexidecimals-Octals-Binary-Decimals)
 - [File IO]()
 - [String/Char Comparison]()
 - [String/List Manipulation]()
