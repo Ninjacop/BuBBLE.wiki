@@ -8,7 +8,7 @@
 - [Conditionals](https://github.com/Ninjacop/BuBBLE/wiki/Conditionals)
 - [Regular and Anonymous Functions](https://github.com/Ninjacop/BuBBLE/wiki/Regular-and-Anonymous-Functions)
 - [Hexidecimals, Decimals, Binary and Octals](https://github.com/Ninjacop/BuBBLE/wiki/Hexidecimals-Octals-Binary-Decimals)
-- [File IO]()
+- [File IO & REPL IO](https://github.com/Ninjacop/BuBBLE/wiki/File-IO-&-REPL-IO)
 - [String/Char Comparison]()
 - [String/List Manipulation]()
 
