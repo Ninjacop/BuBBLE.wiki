@@ -43,6 +43,6 @@ Arguments go like this:
 
 ex: 
 
-   (case (concat "do" "g") 
-           (("cat" "mouse") (print "Tom and Jerry"))
-           (("blue" "dog") (print "Blues Clues"))) => "Blues Clues"
+    (case (concat "do" "g") 
+            (("cat" "mouse") (print "Tom and Jerry"))
+            (("blue" "dog") (print "Blues Clues"))) => "Blues Clues"
