@@ -5,7 +5,7 @@
 - [Arithmetic and Comparison](https://github.com/Ninjacop/BuBBLE/wiki/Arithmetic-and-Comparison)
 - [Types](https://github.com/Ninjacop/BuBBLE/wiki/Types)
 - [Defining Variables](https://github.com/Ninjacop/BuBBLE/wiki/Defining-Variables)
-- [Conditionals]()
+- [Conditionals](https://github.com/Ninjacop/BuBBLE/wiki/Conditionals)
 - [Regular and Anonymous Functions]()
 - [Hexidecimals, Decimals, Binary and Octals](https://github.com/Ninjacop/BuBBLE/wiki/Hexidecimals-Octals-Binary-Decimals)
 - [File IO]()
