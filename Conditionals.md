@@ -6,13 +6,17 @@ Ah, the most ubiquitous conditional to rule them all.
 
 Arguments go like this: 
 
-    (if ( conditonal expression ) ( evaluate when condition is true ) ( evaluate when condition is false ))
+    (if ( conditional expression )
+        ( evaluate when condition is true ) 
+        ( evaluate when condition is false ))
 
 ex:
  
-    (if (eq 1 4) "this is true "this is false") => "this is false"
+    (if (eq 1 4) "this is true" "this is false") => "this is false"
 
-    (if (eq "ham" "ham") (+ 5 7) (+ 2 8)) => 13
+    (if (eq "ham" "ham") 
+        (+ 5 7) 
+        (+ 2 8)) => 13
 
 
 ## cond
